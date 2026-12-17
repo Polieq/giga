@@ -1,0 +1,15 @@
+[package]
+name = "giga"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "A lightweight, Nano-inspired terminal text editor for Linux"
+
+[dependencies]
+arboard = { version = "3.7", default-features = false }
+nix = { version = "0.31", features = ["term","poll"] }
+unicode-segmentation = "1.12"
+unicode-width = "0.2"
+serde = {version="1",features=["derive"]}
+toml = "0.8"
+toml_edit = "0.22"

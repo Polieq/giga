@@ -1,0 +1,23 @@
+[editor]
+line_numbers = true
+tab_size = 4
+insert_spaces = true
+auto_indent = true
+auto_close_brackets = true
+highlight_current_line = true
+
+[appearance]
+# Alt+S previews default, ocean, ember and paper.
+theme = "default"
+syntax_highlighting = true
+colored_brackets = false
+indent_rainbow = false
+show_whitespace = false
+
+[explorer]
+width = 24
+show_hidden = false
+
+[completion]
+enabled = true
+minimum_prefix = 3

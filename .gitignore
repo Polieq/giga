@@ -1,0 +1,6 @@
+/target/
+.giga-*.tmp
+
+# Local project notes
+/AGENTS.md
+/docs/

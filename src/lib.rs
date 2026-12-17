@@ -1,0 +1,11 @@
+pub mod app;
+pub mod cli;
+pub mod clipboard;
+pub mod completion;
+pub mod config;
+pub mod core;
+pub mod explorer;
+pub mod filesystem;
+pub mod syntax;
+pub mod terminal;
+pub mod ui;
