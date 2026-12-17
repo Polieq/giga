@@ -1,4 +1,11 @@
-# Giga
+<h1 align="center">Giga</h1>
+
+<p align="center">
+  <a href="https://github.com/Polieq/giga/actions/workflows/ci.yml"><img alt="CI on master" src="https://github.com/Polieq/giga/actions/workflows/ci.yml/badge.svg?branch=master"></a>
+  <a href="Cargo.toml"><img alt="Rust 2024 edition" src="https://img.shields.io/badge/Rust-2024-c45528?logo=rust&amp;logoColor=white"></a>
+  <a href="#get-started"><img alt="Platform: Linux" src="https://img.shields.io/badge/Platform-Linux-086b88?logo=linux&amp;logoColor=white"></a>
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-16836b"></a>
+</p>
 
 Giga is a lightweight text editor for the Linux terminal, inspired by Nano but with more modern features like tabs, file explorer, syntax coloring, word suggestions and more!
 
